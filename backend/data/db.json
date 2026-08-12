@@ -1,0 +1,178 @@
+{
+  "users": [
+    {
+      "_id": "mock_std_1",
+      "name": "Alice Smith",
+      "email": "alice@gmail.com",
+      "password": "$2a$10$oSQILO1/yMsPebBZhuBoReHHXQ0vq3TeH6NSuWtbqn1v6j6mqwuOq",
+      "phone": "9876543210",
+      "college": "IIT Bombay",
+      "degree": "B.Tech Computer Science",
+      "skills": [
+        "React",
+        "Node.js",
+        "CSS",
+        "JavaScript"
+      ],
+      "resume": "",
+      "profileImage": "",
+      "role": "Student",
+      "createdAt": "2026-07-12T05:37:01.791Z"
+    },
+    {
+      "_id": "mock_std_2",
+      "name": "Bob Jones",
+      "email": "bob@gmail.com",
+      "password": "$2a$10$aCZiZ9k7xZ438eoMwqBJ4eEzwX.WTZu7xTVof4vy3ukITscs/Bmay",
+      "phone": "8765432109",
+      "college": "BITS Pilani",
+      "degree": "B.E. Information Technology",
+      "skills": [
+        "Python",
+        "SQL",
+        "Django",
+        "HTML"
+      ],
+      "resume": "",
+      "profileImage": "",
+      "role": "Student",
+      "createdAt": "2026-07-12T05:37:01.791Z"
+    },
+    {
+      "_id": "mock_com_1",
+      "companyName": "TechCorp Solutions",
+      "email": "techcorp@gmail.com",
+      "password": "$2a$10$xTI.ORrk1G2MVjXPCg4VEuVQU6BYxCjLPi4.xSoZCYiByA4npMVYK",
+      "website": "https://techcorp.com",
+      "location": "Bengaluru, India",
+      "description": "TechCorp Solutions is a leading global software provider specializing in cloud systems, web architectures, and mobile app design.",
+      "logo": "",
+      "role": "Company",
+      "createdAt": "2026-07-12T05:37:01.791Z"
+    },
+    {
+      "_id": "mock_com_2",
+      "companyName": "DesignStudio Agency",
+      "email": "designstudio@gmail.com",
+      "password": "$2a$10$fH1m0bLQ6AnuJK.7GhvxSerl//BpjHxlvbagj6Yfzw7zIE.wuNpa2",
+      "website": "https://designstudio.io",
+      "location": "Mumbai, India",
+      "description": "DesignStudio is an award-winning creative agency focused on user experience, UI frameworks, branding, and modern front-ends.",
+      "logo": "",
+      "role": "Company",
+      "createdAt": "2026-07-12T05:37:01.791Z"
+    },
+    {
+      "_id": "mock_user_1784523916608",
+      "email": "madihaafsheen@gmail.com",
+      "password": "$2a$10$VoTK63/K8fuIU2FaRbgwieZo6onVhmzEZ0p6KvMMn1M0golTv4hk2",
+      "role": "Student",
+      "createdAt": "2026-07-20T05:05:16.608Z",
+      "name": "madiha afsheen",
+      "phone": "9989897067",
+      "college": "",
+      "degree": "",
+      "skills": [],
+      "resume": "",
+      "profileImage": ""
+    }
+  ],
+  "internships": [
+    {
+      "_id": "mock_intern_1",
+      "title": "Full-Stack Developer Intern",
+      "company": "mock_com_1",
+      "description": "We are seeking a Full-Stack developer comfortable with MERN stack. You will build user features, integrate third-party web APIs, and write modular backend endpoints.",
+      "stipend": 15000,
+      "duration": "3 Months",
+      "location": "Bengaluru",
+      "mode": "Remote",
+      "skillsRequired": [
+        "React",
+        "Node.js",
+        "MongoDB",
+        "Express"
+      ],
+      "lastDate": "2026-08-11T05:37:01.791Z",
+      "createdAt": "2026-07-12T05:37:01.791Z"
+    },
+    {
+      "_id": "mock_intern_2",
+      "title": "Python & Django Engineer",
+      "company": "mock_com_1",
+      "description": "Join our backend systems team to write algorithms, design database models, and build robust dashboard utilities using Django.",
+      "stipend": 18000,
+      "duration": "6 Months",
+      "location": "Bengaluru / Hybrid",
+      "mode": "Hybrid",
+      "skillsRequired": [
+        "Python",
+        "Django",
+        "PostgreSQL",
+        "REST API"
+      ],
+      "lastDate": "2026-07-27T05:37:01.791Z",
+      "createdAt": "2026-07-12T05:37:01.791Z"
+    },
+    {
+      "_id": "mock_intern_3",
+      "title": "UI/UX Designer Intern",
+      "company": "mock_com_2",
+      "description": "Looking for a creative designer to draft Figma prototypes, conduct customer research, and build beautiful landing pages.",
+      "stipend": 12000,
+      "duration": "4 Months",
+      "location": "Mumbai",
+      "mode": "Onsite",
+      "skillsRequired": [
+        "Figma",
+        "UI Design",
+        "CSS",
+        "HTML"
+      ],
+      "lastDate": "2026-08-01T05:37:01.791Z",
+      "createdAt": "2026-07-12T05:37:01.791Z"
+    },
+    {
+      "_id": "mock_intern_4",
+      "title": "Frontend React Developer",
+      "company": "mock_com_2",
+      "description": "Seeking a frontend developer who loves Tailwind and React. You will work on layouts, dark mode components, and web hooks.",
+      "stipend": 10000,
+      "duration": "3 Months",
+      "location": "Remote",
+      "mode": "Remote",
+      "skillsRequired": [
+        "React",
+        "JavaScript",
+        "CSS",
+        "Tailwind"
+      ],
+      "lastDate": "2026-08-26T05:37:01.792Z",
+      "createdAt": "2026-07-12T05:37:01.792Z"
+    }
+  ],
+  "applications": [
+    {
+      "_id": "mock_app_1",
+      "studentId": "mock_std_1",
+      "internshipId": "mock_intern_1",
+      "status": "Pending",
+      "appliedDate": "2026-07-10T05:37:01.792Z"
+    },
+    {
+      "_id": "mock_app_2",
+      "studentId": "mock_std_2",
+      "internshipId": "mock_intern_2",
+      "status": "Accepted",
+      "appliedDate": "2026-07-08T05:37:01.792Z"
+    }
+  ],
+  "admins": [
+    {
+      "_id": "mock_adm_1",
+      "username": "admin",
+      "password": "$2a$10$89vy/99.QKgJcS66uRBE8uEJ4clsEG.uZ8ToAILSl5ParGEWQPpUK",
+      "role": "Admin"
+    }
+  ]
+}
